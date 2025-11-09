@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>DOM Manipulation</title>
+</head>
+<body>
+<div class="body" id="body">
+    <!--This is my header-->
+    <header class="myheader">
+        <img src="logo.jpg" alt="mylogo" id="image">
+        <h1>MY DASHBOARD</h1>
+    </header>
+    <!--This is the input/output section-->
+    <div>
+        <input type="text" placeholder="Enter Your Name...." class="myinput" id="name">    
+        <button id="myButton">Enter</button>
+        <p id="myName" >Hello, Friend!</p>
+    </div>
+    <!--This is mood dashing Section for growing and shrinking mood-->
+    <main>
+        <h3>Check Out the Mood Box</h3>
+        <div id="myMood"></div>
+        <button id="growBtn" class="btnGrowShrink">Grow</button>
+        <button id="shrinkBtn" class="btnGrowShrink">Shrink</button>
+
+        <!--This is button for night and dark Mood-->
+        <button id="day_nightBtn">Switch to Dark Mood</button>
+
+        <!--This is the section for secret word both showing and collapsing it-->
+        <button id="Secretbtn">Show Secret Word</button>
+        <p id="hiddenWord">Stay Focus and pursue your dream without relenting, in due time it will show</p>
+    </main>    
+</div>    
+</body>
+</html>
+<script src="Dom.js"></script>
